@@ -2,7 +2,7 @@
 ##Create database
 
 Go to the root of source and run the following command to creat m_users table
-php app/console doctrine:schema:update --force
+> php app/console doctrine:schema:update --force
 
 ## Create user
 
