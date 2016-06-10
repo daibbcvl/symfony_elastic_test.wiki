@@ -26,13 +26,15 @@ site_url/app_dev.php/login
 
 URL: site_url/app_dev.php/create_doc
 
-Search document by word or a part of word:
+##Search document by word or a part of word:
 
 
 
-URL: site_url/app_dev.php/find_doc/{word}
+* URL: 
+site_url/app_dev.php/find_doc/{word}
 
-VD: site_url/app_dev.php/find_doc/acme
+* VD:
+ site_url/app_dev.php/find_doc/acme
     site_url/app_dev.php/find_doc/Acme
     site_url/app_dev.php/find_doc/EST5
 
