@@ -11,8 +11,7 @@ site_url/app_dev.php/generateuser
 
 array('user1'=>'ROLE_USER','user2'=>'ROLE_USER','admin1'=>'ROLE_ADMIN','admin2'=>'ROLE_ADMIN','supper_admin'=>'ROLE_SUPER_ADMIN');
         
-**Login to url:
-
+**Login to url:**
 site_url/app_dev.php/login
 
 **The following url depends on ROLE:**
