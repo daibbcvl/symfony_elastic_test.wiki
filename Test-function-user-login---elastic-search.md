@@ -1,13 +1,14 @@
-# Create database
+# User
+##Create database
 
 Go to the root of source and run the following command to creat m_users table
 php app/console doctrine:schema:update --force
 
-# Create user
+## Create user
 
 site_url/app_dev.php/generateuser
 
-# Login page:
+## Login page:
 
 array('user1'=>'ROLE_USER','user2'=>'ROLE_USER','admin1'=>'ROLE_ADMIN','admin2'=>'ROLE_ADMIN','supper_admin'=>'ROLE_SUPER_ADMIN');
         
