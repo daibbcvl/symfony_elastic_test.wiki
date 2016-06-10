@@ -20,6 +20,12 @@ site_url/app_dev.php/login
 * site_url/app_dev.php/book1: ROLE_ADMIN (admin1)
 * site_url/app_dev.php/book2: ROLE_SUPER_ADMIN (supper)
 
+# Document
+## Add new document
+
+
+Search document by word or a part of word:
+
 
 
 
