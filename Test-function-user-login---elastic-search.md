@@ -35,8 +35,8 @@ site_url/app_dev.php/find_doc/{word}
 
 * VD:
  * site_url/app_dev.php/find_doc/acme
-*  site_url/app_dev.php/find_doc/Acme
-*  site_url/app_dev.php/find_doc/EST5
+ * site_url/app_dev.php/find_doc/Acme
+ * site_url/app_dev.php/find_doc/EST5
 
 
 
