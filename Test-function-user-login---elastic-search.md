@@ -14,11 +14,11 @@ array('user1'=>'ROLE_USER','user2'=>'ROLE_USER','admin1'=>'ROLE_ADMIN','admin2'=
 Login to url
 site_url/app_dev.php/login
 
-The following url depends on ROLE
+The following url depends on ROLE:
 
-site_url/app_dev.php/book: ROLE_USER (user1)
-site_url/app_dev.php/book1: ROLE_ADMIN (admin1)
-site_url/app_dev.php/book2: ROLE_SUPER_ADMIN (supper)
+* site_url/app_dev.php/book: ROLE_USER (user1)
+* site_url/app_dev.php/book1: ROLE_ADMIN (admin1)
+* site_url/app_dev.php/book2: ROLE_SUPER_ADMIN (supper)
 
 
 
